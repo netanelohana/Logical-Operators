@@ -1,0 +1,21 @@
+# 1:
+is_online = True
+has_access = False
+print(is_online and has_access)
+
+# 2:
+print(is_online or has_access)
+
+# 3:
+status = False
+print(not status)
+
+# 4:
+age = 20 
+has_id = True
+print(age >= 18 and has_id == True)
+
+# 5:
+level = 3
+print(1 <= level <= 5)
+
